@@ -193,6 +193,8 @@ End of assembler dump.
 There is setup for [cudatext](https://cudatext.github.io/) and [micro](https://micro-editor.github.io/) editors
 in the *tools/editors* folder.
 
+An extension for the [Zed](https://zed.dev/) editor is available [here](https://github.com/tenko/zed-ecsoberon).
+
 ## TODO
 
 * Add missing drivers for *STM32L4* and *STM32C5 MCUs*.
