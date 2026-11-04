@@ -2,7 +2,13 @@
 
 Without a language server the editor support is rather limited compared to other languages.
 
-I have found [cudatext](https://cudatext.github.io/) simplest to customize and use this editor daily.
+I have found [Zed](https://zed.dev/) simplest to customize and use this editor daily.
+
+The [Zed](https://zed.dev/)extension [here](https://github.com/tenko/zed-ecsoberon) har support for:
+- Syntaxt highlighting
+- Coude outline tree
+- Marks parser errors
+- Completion
 
 [cudatext](https://cudatext.github.io/) setup has support for:
 - Syntaxt highlighting
