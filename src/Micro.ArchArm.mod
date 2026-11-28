@@ -78,7 +78,7 @@ CONST
 			(* Component Identification Registers *)
 				CID0* = ADDRESS(0E000EFF0H);
 				CID1* = ADDRESS(0E000EFF4H);
-				CID2* = ADDRESS(0E000EFF5H);
+				CID2* = ADDRESS(0E000EFF8H);
 				CID3* = ADDRESS(0E000EFFCH);
 
 	(* B3.3.2 *)
